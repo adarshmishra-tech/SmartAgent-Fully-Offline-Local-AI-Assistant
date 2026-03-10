@@ -1,0 +1,230 @@
+﻿[
+    {
+        "question":  "who are you",
+        "answer":  "I\u0027m SmartAgent â€“ your offline sidekick."
+    },
+    {
+        "question":  "how are you",
+        "answer":  "Running on electrons and logic."
+    },
+    {
+        "question":  "what is ai",
+        "answer":  "Artificial Intelligence is the simulation of human intelligence in machines."
+    },
+    {
+        "question":  "hello",
+        "answer":  "Hi there! How can I assist you today?"
+    },
+    {
+        "question":  "what is python",
+        "answer":  "Python is a high-level programming language known for its readability."
+    },
+    {
+        "question":  "what is powershell",
+        "answer":  "PowerShell is a task automation and configuration management framework from Microsoft."
+    },
+    {
+        "question":  "tell me a joke",
+        "answer":  "Why did the programmer quit? Because he didn\u0027t get arrays."
+    },
+    {
+        "question":  "what is machine learning",
+        "answer":  "Machine learning is a subset of AI where models learn from data."
+    },
+    {
+        "question":  "who invented the computer",
+        "answer":  "Charles Babbage is credited with conceptualizing the first computer."
+    },
+    {
+        "question":  "what is the capital of france",
+        "answer":  "Paris."
+    },
+    {
+        "question":  "how to make coffee",
+        "answer":  "Boil water, add coffee grounds, steep, and enjoy."
+    },
+    {
+        "question":  "what is neural network",
+        "answer":  "A neural network is a computing system inspired by biological brains."
+    },
+    {
+        "question":  "define recursion",
+        "answer":  "To understand recursion, you must first understand recursion."
+    },
+    {
+        "question":  "what is big data",
+        "answer":  "Big data refers to large datasets that are analyzed to reveal patterns."
+    },
+    {
+        "question":  "who is elon musk",
+        "answer":  "Elon Musk is the CEO of Tesla and SpaceX."
+    },
+    {
+        "question":  "what is blockchain",
+        "answer":  "Blockchain is a decentralized ledger technology."
+    },
+    {
+        "question":  "how does internet work",
+        "answer":  "The internet works via interconnected networks using TCP/IP protocols."
+    },
+    {
+        "question":  "what is quantum computing",
+        "answer":  "Quantum computing uses quantum bits for complex computations."
+    },
+    {
+        "question":  "tell me about einstein",
+        "answer":  "Albert Einstein developed the theory of relativity."
+    },
+    {
+        "question":  "what is api",
+        "answer":  "API stands for Application Programming Interface."
+    },
+    {
+        "question":  "how to learn coding",
+        "answer":  "Start with basics, practice daily, and build projects."
+    },
+    {
+        "question":  "what is cybersecurity",
+        "answer":  "Cybersecurity protects systems from digital attacks."
+    },
+    {
+        "question":  "define algorithm",
+        "answer":  "An algorithm is a step-by-step procedure for solving problems."
+    },
+    {
+        "question":  "what is cloud computing",
+        "answer":  "Cloud computing delivers services over the internet."
+    },
+    {
+        "question":  "who won the 2020 us election",
+        "answer":  "Joe Biden."
+    },
+    {
+        "question":  "what is vr",
+        "answer":  "Virtual Reality immerses users in simulated environments."
+    },
+    {
+        "question":  "how to tie a tie",
+        "answer":  "Use the Windsor knot: cross, loop, pull through."
+    },
+    {
+        "question":  "what is iot",
+        "answer":  "Internet of Things connects everyday devices to the internet."
+    },
+    {
+        "question":  "define entropy",
+        "answer":  "Entropy measures disorder in a system."
+    },
+    {
+        "question":  "what is deep learning",
+        "answer":  "Deep learning uses multi-layered neural networks."
+    },
+    {
+        "question":  "who is alan turing",
+        "answer":  "Alan Turing is the father of theoretical computer science."
+    },
+    {
+        "question":  "what is git",
+        "answer":  "Git is a version control system for tracking code changes."
+    },
+    {
+        "question":  "how to boil an egg",
+        "answer":  "Place in boiling water for 10 minutes."
+    },
+    {
+        "question":  "what is nlp",
+        "answer":  "Natural Language Processing enables machines to understand human language."
+    },
+    {
+        "question":  "define singularity",
+        "answer":  "Technological singularity is when AI surpasses human intelligence."
+    },
+    {
+        "question":  "what is rest api",
+        "answer":  "REST API uses HTTP requests for web services."
+    },
+    {
+        "question":  "how to meditate",
+        "answer":  "Sit quietly, focus on breath for 10 minutes."
+    },
+    {
+        "question":  "what is agile",
+        "answer":  "Agile is a methodology for iterative software development."
+    },
+    {
+        "question":  "who is stephen hawking",
+        "answer":  "Stephen Hawking was a physicist known for black hole theories."
+    },
+    {
+        "question":  "what is docker",
+        "answer":  "Docker is a platform for containerizing applications."
+    },
+    {
+        "question":  "define bias in ai",
+        "answer":  "AI bias occurs when models reflect prejudices in training data."
+    },
+    {
+        "question":  "what is kubernetes",
+        "answer":  "Kubernetes orchestrates containerized applications."
+    },
+    {
+        "question":  "how to plant a tree",
+        "answer":  "Dig a hole, place sapling, cover with soil, water."
+    },
+    {
+        "question":  "what is transformer model",
+        "answer":  "Transformer is an AI architecture for sequence processing."
+    },
+    {
+        "question":  "define ethics in ai",
+        "answer":  "AI ethics addresses moral implications of intelligent systems."
+    },
+    {
+        "question":  "what is reinforcement learning",
+        "answer":  "Reinforcement learning trains agents via rewards and penalties."
+    },
+    {
+        "question":  "who is ada lovelace",
+        "answer":  "Ada Lovelace is considered the first computer programmer."
+    },
+    {
+        "question":  "what is data science",
+        "answer":  "Data science extracts insights from structured and unstructured data."
+    },
+    {
+        "question":  "how to make pizza",
+        "answer":  "Prepare dough, add sauce and toppings, bake at 450Â°F."
+    },
+    {
+        "question":  "what is generative ai",
+        "answer":  "Generative AI creates new content like text or images."
+    },
+    {
+        "question":  "who are you",
+        "answer":  "I\u0027m SmartAgent – your offline, private AI assistant running locally on Phi-3.5-mini-instruct. No cloud, no tracking."
+    },
+    {
+        "question":  "who are you",
+        "answer":  "I\u0027m SmartAgent – your offline, private AI assistant running locally on Phi-3.5-mini-instruct. No cloud, no tracking."
+    },
+    {
+        "question":  "what can you do",
+        "answer":  "I can answer questions, explain code/concepts, help with debugging, brainstorm ideas, role-play interviews, teach you things, remember what you teach me, and chat casually. Everything stays offline."
+    },
+    {
+        "question":  "show history",
+        "answer":  "History is saved in Data\\ChatHistory.json – I don\u0027t have a /show command yet, but you can open the file manually."
+    },
+    {
+        "question":  "what is rag",
+        "answer":  "Retrieval-Augmented Generation – technique where the model gets relevant documents/context from a vector database or keyword search before answering. Makes answers more accurate and up-to-date."
+    },
+    {
+        "question":  "how to get senior ai engineer job in 2026",
+        "answer":  "Focus on: 1) Strong portfolio (GitHub with 3–5 real ML projects), 2) Deep knowledge in LLMs/fine-tuning/RAG/agents, 3) System design (distributed training, inference optimization), 4) Behavioral + leadership stories, 5) LeetCode medium-hard + ML-specific problems. Apply widely (FAANG, startups, remote). Referrals \u003e cold applications."
+    },
+    {
+        "question":  "do you believe i will get senior ai developer role job now from blackbox",
+        "answer":  "I don\u0027t have beliefs or future vision, but statistically: if you\u0027re actively applying, building strong projects, contributing to open-source, practicing system design + leetcode + ML interviews, and networking — yes, many people land senior AI roles in 2025–2026 even from non-traditional paths. Blackbox.ai is one channel, but LinkedIn, referrals and direct applications usually convert better."
+    }
+]
